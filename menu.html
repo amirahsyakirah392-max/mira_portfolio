@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Menu | Crumb & Cloud Bakehouse</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body data-page="menu">
+    <main id="pageContent">
+      <section class="page-hero">
+        <div class="container">
+          <div class="eyebrow">OUR DESSERT MENU</div>
+          <h1>Digital <span class="script">Menu</span></h1>
+          <p>
+            Explore our signature cakes and latest new arrival. Search, filter
+            and customise each item before adding it to your cart.
+          </p>
+        </div>
+      </section>
+      <section class="menu-section">
+        <div class="container">
+          <div class="menu-tools">
+            <input
+              id="search"
+              class="search"
+              placeholder="🔍 Search cakes..."
+            />
+            <div class="filters">
+              <button class="filter active" data-filter="all">All Cakes</button
+              ><button class="filter" data-filter="new">New Arrival</button
+              ><button class="filter" data-filter="chocolate">Chocolate</button
+              ><button class="filter" data-filter="fruity">Fruity</button
+              ><button class="filter" data-filter="matcha">Matcha</button
+              ><button class="filter" data-filter="cheesecake">
+                Cheesecake
+              </button>
+            </div>
+          </div>
+          <div class="cake-grid" id="productGrid"></div>
+        </div>
+      </section>
+    </main>
+    <script src="../js/app.js"></script>
+  </body>
+</html>
