@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Order | Crumb & Cloud Bakehouse</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body data-page="order">
+    <main id="pageContent">
+      <section class="page-hero">
+        <div class="container">
+          <div class="eyebrow">STEP 03 • ORDER</div>
+          <h1>Place Your <span class="script">Order</span></h1>
+          <p>
+            Review your cakes, choose collection or delivery, apply a promotion
+            and select a payment method.
+          </p>
+        </div>
+      </section>
+      <section class="cart-panel" id="cart">
+        <div class="container">
+          <div class="cart-layout">
+            <div class="card" id="cartItems"></div>
+            <aside class="card summary">
+              <div class="eyebrow">ORDER SUMMARY</div>
+              <h2 style="font-size: 32px; margin: 5px 0">Your total</h2>
+              <div id="cartSummary"></div>
+              <a class="btn outline full" href="menu.html">← Add More Cakes</a>
+              <a class="btn primary full checkout-jump" href="#checkout">Proceed to Checkout →</a>
+            </aside>
+          </div>
+        </div>
+      </section>
+      <section class="order-section" id="checkout">
+        <div class="container">
+          <div class="order-grid">
+            <div class="order-copy">
+              <div class="eyebrow" style="color: #d8e3d1">
+                STEP 04 • CHECKOUT
+              </div>
+              <h2>Make your <span class="script">order?</span></h2>
+              <p>
+                Enter your details, choose how you want to receive your cakes,
+                then review everything before confirmation.
+              </p>
+              <div class="checks">
+                <div>✓ Cake & quantity</div>
+                <div>✓ Custom message</div>
+                <div>✓ Date & time</div>
+                <div>✓ Pick-up / delivery</div>
+                <div>✓ Promotion</div>
+                <div>✓ Payment method</div>
+              </div>
+            </div>
+            <form class="form" id="orderForm">
+              <h3>Customer Details</h3>
+              <div class="field">
+                <label>YOUR NAME *</label
+                ><input id="name" required placeholder="Enter your name" />
+              </div>
+              <div class="two">
+                <div class="field">
+                  <label>PHONE / WHATSAPP *</label
+                  ><input id="phone" required placeholder="01X-XXXXXXX" />
+                </div>
+                <div class="field">
+                  <label>EMAIL</label
+                  ><input id="email" type="email" placeholder="Optional" />
+                </div>
+              </div>
+              <div class="two">
+                <div class="field">
+                  <label>PREFERRED DATE *</label
+                  ><input id="date" type="date" required />
+                </div>
+                <div class="field">
+                  <label>COLLECTION TIME *</label
+                  ><select id="time" required>
+                    <option value="">Select time</option>
+                    <option>10:00 AM</option>
+                    <option>11:00 AM</option>
+                    <option>12:00 PM</option>
+                    <option>1:00 PM</option>
+                    <option>2:00 PM</option>
+                    <option>3:00 PM</option>
+                    <option>4:00 PM</option>
+                    <option>5:00 PM</option>
+                    <option>6:00 PM</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label>ORDER ARRANGEMENT *</label>
+                <div class="options">
+                  <label class="option"
+                    ><input
+                      type="radio"
+                      name="method"
+                      value="Pick-up"
+                      required
+                    />
+                    Pick-up <small>FREE</small></label
+                  ><label class="option"
+                    ><input
+                      type="radio"
+                      name="method"
+                      value="Local / campus delivery"
+                    />
+                    Campus delivery <small>RM2</small></label
+                  ><label class="option"
+                    ><input
+                      type="radio"
+                      name="method"
+                      value="Nearby delivery"
+                    />
+                    Nearby delivery <small>RM5</small></label
+                  ><label class="option"
+                    ><input type="radio" name="method" value="Walk-in" />
+                    Walk-in</label
+                  >
+                </div>
+              </div>
+              <div class="field">
+                <label>COLLECTION / DELIVERY LOCATION *</label
+                ><input
+                  id="location"
+                  required
+                  placeholder="Enter agreed location / visit point"
+                />
+              </div>
+              <div class="field">
+                <label>PROMO CODE</label>
+                <div class="promo-input">
+                  <input id="promo" placeholder="Try WELCOME2" /><button
+                    type="button"
+                    class="btn outline"
+                    id="applyPromo"
+                  >
+                    Apply
+                  </button>
+                </div>
+                <small id="promoMsg"></small>
+              </div>
+              <div class="field">
+                <label>PAYMENT METHOD *</label>
+                <div class="options two-options">
+                  <label class="option"
+                    ><input
+                      type="radio"
+                      name="payment"
+                      value="Cash on collection"
+                      required
+                    />
+                    Cash on collection</label
+                  ><label class="option"
+                    ><input type="radio" name="payment" value="DuitNow QR" />
+                    DuitNow QR</label
+                  ><label class="option"
+                    ><input
+                      type="radio"
+                      name="payment"
+                      value="Online banking"
+                    />
+                    Online banking</label
+                  >
+                </div>
+              </div>
+              <div class="field">
+                <label>ADDITIONAL NOTES</label
+                ><textarea
+                  id="notes"
+                  rows="3"
+                  placeholder="Special instructions"
+                ></textarea>
+              </div>
+              <div class="notice">
+                <b>Prototype note:</b> payment selection demonstrates the
+                intended digital checkout flow. No real payment is processed.
+              </div>
+              <button class="btn primary full">Review & Confirm Order</button>
+              <div class="confirm" id="confirmation"></div>
+              <div class="confirm hidden" id="success"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="../js/app.js"></script>
+  </body>
+</html>
